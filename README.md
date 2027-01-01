@@ -29,7 +29,8 @@ A Google Tag Manager **web variable template** that returns the time since a pag
 - Session options return undefined without `analytics_storage` consent.
 - In BigQuery, seconds can appear in `double_value` or `int_value`. Use `COALESCE(value.double_value, value.int_value)`.
 
-The template sends no data and writes no cookies.
+The template sends no data and writes no cookies.  
+Tasuku Arai assumes no responsibility for any disadvantages arising from the use of this template, as such matters can be adjusted at the user's discretion.
 
 ---
 
@@ -62,5 +63,6 @@ The template sends no data and writes no cookies.
 - GA4セッションは1秒単位です。初回訪問でGA4がCookieを作る前は取得できません。また、GA4が新しいセッションを始めるまでは、前回のセッションの値が出ることがあります。
 - セッション系は、`analytics_storage` の同意がないと値を返しません。
 - BigQueryでは、秒の値が `double_value` と `int_value` に分かれることがあります。`COALESCE(value.double_value, value.int_value)` で取得してください。
+- このテンプレートにより生じたデメリットに対しては、使用者の判断により調整できることから、Tasuku Araiは責任を負いません。
 
 このテンプレートは、外部への送信もCookieの書き込みもしません。
