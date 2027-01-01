@@ -1,0 +1,6 @@
+homepage: "https://github.com/TaskArai/variable_time_since_start_forGTM"
+documentation: "https://github.com/TaskArai/variable_time_since_start_forGTM/blob/main/README.md"
+versions:
+  # Latest version
+  - sha: REPLACE_WITH_COMMIT_SHA
+    changeNotes: Initial release.
