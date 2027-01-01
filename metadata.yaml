@@ -2,5 +2,5 @@ homepage: "https://github.com/TaskArai/variable_time_since_start_forGTM"
 documentation: "https://github.com/TaskArai/variable_time_since_start_forGTM/blob/main/README.md"
 versions:
   # Latest version
-  - sha: 9a31a21eb3bbd7c4c2161a99cb3238a8d7d197be
+  - sha: 9116ab6fc700f9db9bcb06105ac513f11555a4fa
     changeNotes: Initial release.
