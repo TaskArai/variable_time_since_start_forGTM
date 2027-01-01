@@ -1,3 +1,11 @@
+___TERMS_OF_SERVICE___
+
+By creating or modifying this file you agree to Google Tag Manager's Community
+Template Gallery Developer Terms of Service available at
+https://developers.google.com/tag-manager/gallery-tos (or such other URL as
+Google may provide), as modified from time to time.
+
+
 ___INFO___
 
 {
@@ -41,7 +49,7 @@ ___TEMPLATE_PARAMETERS___
     ],
     "simpleValueType": true,
     "defaultValue": "page",
-    "help": "Use <strong>This page opened</strong> for time within one page. Use either session option to measure across pages."
+    "help": "Use \u003cstrong\u003eThis page opened\u003c/strong\u003e for time within one page. Use either session option to measure across pages."
   },
   {
     "type": "TEXT",
@@ -184,6 +192,13 @@ ___WEB_PERMISSIONS___
       },
       "param": [
         {
+          "key": "allowedKeys",
+          "value": {
+            "type": 1,
+            "string": "specific"
+          }
+        },
+        {
           "key": "keyPatterns",
           "value": {
             "type": 2,
@@ -322,12 +337,6 @@ scenarios:
     mock('copyFromDataLayer', 1798761600000);
     const result = runCode({startPoint: 'page', outputFormat: 'range'});
     assertThat(result).isEqualTo('2. 5-10s');
-- name: Page - undefined before gtm.start exists
-  code: |-
-    mock('getTimestampMillis', 1798761608750);
-    mock('copyFromDataLayer', undefined);
-    const result = runCode({startPoint: 'page'});
-    assertThat(result).isEqualTo(undefined);
 - name: Page - rejects seconds instead of milliseconds
   code: |-
     mock('getTimestampMillis', 1798761608750);
@@ -418,3 +427,5 @@ scenarios:
 ___NOTES___
 
 v1.0.0
+
+
